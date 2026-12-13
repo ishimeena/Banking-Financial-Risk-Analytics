@@ -1,0 +1,21 @@
+# Streamlit Web Application
+streamlit
+
+# Data Analysis
+pandas
+numpy
+
+# Excel File Processing
+openpyxl
+
+# Word Report Generation
+python-docx
+
+# PDF Report Generation
+reportlab
+
+# Charts and Visualizations
+matplotlib
+
+# AI Integration
+ollama
